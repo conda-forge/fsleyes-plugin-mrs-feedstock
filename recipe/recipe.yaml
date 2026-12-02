@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: fsleyes-plugin-mrs
-  version: 0.1.13
+  version: "0.1.14"
   python_min: '3.11'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fsleyes-plugin-mrs/fsleyes_plugin_mrs-${{ version }}.tar.gz
-  sha256: 5671bb5eb1f51550fde95b902fc6707e6a0965ec31d2e3535701c7c8c704b676
+  sha256: 9e0a4e5f7e7e74d107a5eab96b9bbc1b76cc1261f5fcf9ff1383d5549ca459a7
 
 build:
   noarch: python
